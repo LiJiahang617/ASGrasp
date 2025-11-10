@@ -1,3 +1,6 @@
 [submodule "gsnet"]
 	path = gsnet
 	url = https://github.com/jun7-shi/gsnet.git
+[submodule "src/RM_API2"]
+	path = src/RM_API2
+	url = https://github.com/LiJiahang617/RM_API2.git
