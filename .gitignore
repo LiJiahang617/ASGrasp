@@ -22,3 +22,7 @@ src/**/__pycache__/
 data/
 outputs/
 checkpoints/
+deploy_results/
+__pycache__/
+*.pyc
+
