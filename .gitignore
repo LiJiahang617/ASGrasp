@@ -1,28 +1,39 @@
-# Python caches
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Build / logs / temps
-*.log
+# 操作系统和 IDE 文件
 .DS_Store
-.cache/
-tmp/
-temp/
+.idea/
+.vscode/
 
-# Project-generated artifacts
-checkpoints/
-deploy_results/
-
-# Bytecode in subfolders
-graspnetAPI/**/__pycache__/
-src/**/__pycache__/
-
-# (可按需添加：数据和输出目录)
-data/
-outputs/
-checkpoints/
-deploy_results/
+# Python 缓存和包
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.so
+*.a
+*.o
 
+# 虚拟环境
+venv/
+env/
+.env
+
+# 用户指定忽略的大文件和目录
+checkpoints/
+deploy_results/
+test_data/
+
+# 编译临时文件 (根据你的 tree 输出)
+libs/graspness_implementation/knn/build/
+libs/graspness_implementation/knn/dist/
+libs/graspness_implementation/knn/temp.*
+libs/graspness_implementation/pointnet2/build/
+libs/graspness_implementation/pointnet2/dist/
+libs/graspness_implementation/pointnet2/temp.*
+libs/graspnetAPI/build/
+libs/MinkowskiEngine/build/
+libs/MinkowskiEngine/dist/
+libs/MinkowskiEngine/temp.*
+src/RM_API2/Demo/RMDemo_VisualStudio_Project/x64/

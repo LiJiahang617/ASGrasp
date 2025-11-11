@@ -3,4 +3,13 @@
 	url = https://github.com/jun7-shi/gsnet.git
 [submodule "src/RM_API2"]
 	path = src/RM_API2
-	url = https://github.com/LiJiahang617/RM_API2.git
+	url = https://github.com/RealManRobot/RM_API2
+[submodule "libs/graspness_implementation"]
+	path = libs/graspness_implementation
+	url = https://github.com/rhett-chen/graspness_implementation
+[submodule "libs/graspnetAPI"]
+	path = libs/graspnetAPI
+	url = https://github.com/graspnet/graspnetAPI.git
+[submodule "libs/MinkowskiEngine"]
+	path = libs/MinkowskiEngine
+	url = https://github.com/NVIDIA/MinkowskiEngine

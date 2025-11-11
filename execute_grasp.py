@@ -69,7 +69,7 @@ class GraspExecutor:
         Returns:
             numpy.ndarray: 预抓取位姿（4x4变换矩阵）
         """
-        # approach方向是旋转矩阵的第一列（X轴方向）
+        # approach方向是旋转矩阵的第3列（Z轴方向）,因为此时是ee系
         approach_vector = grasp_pose_base[:3, 2]
         
         # 计算预抓取位置（沿approach方向后退）
