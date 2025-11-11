@@ -1,0 +1,656 @@
+2025-11-03 07:01:57 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110301
+2025-11-03 07:01:57 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 07:01:57 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 07:01:57 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 07:01:57 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 07:01:57 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 07:01:57 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 07:01:57 - __main__ - ERROR: 相机连接异常：xioctl(VIDIOC_S_FMT) failed, errno=5 Last Error: Input/output error
+Traceback (most recent call last):
+  File "calib_d405_collect.py", line 209, in displayD405
+    pipeline.start(config)
+RuntimeError: xioctl(VIDIOC_S_FMT) failed, errno=5 Last Error: Input/output error
+2025-11-03 07:02:21 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110302
+2025-11-03 07:02:21 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 07:02:21 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 07:02:21 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 07:02:21 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 07:02:21 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 07:02:21 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 07:02:21 - __main__ - ERROR: 相机连接异常：xioctl(VIDIOC_S_FMT) failed, errno=5 Last Error: Input/output error
+Traceback (most recent call last):
+  File "calib_d405_collect.py", line 209, in displayD405
+    pipeline.start(config)
+RuntimeError: xioctl(VIDIOC_S_FMT) failed, errno=5 Last Error: Input/output error
+2025-11-03 07:04:36 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110303
+2025-11-03 07:04:36 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 07:04:36 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 07:04:36 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 07:04:36 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 07:04:36 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 07:04:36 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 07:04:36 - __main__ - INFO: RealSense D405 相机初始化成功
+2025-11-03 07:04:36 - __main__ - INFO: 开始手眼标定程序（D405版本）
+2025-11-03 07:04:36 - __main__ - INFO: 操作说明：
+2025-11-03 07:04:36 - __main__ - INFO:   - 按 's' 键采集当前帧和机械臂位姿
+2025-11-03 07:04:36 - __main__ - INFO:   - 按 'q' 键退出程序
+2025-11-03 07:04:36 - __main__ - INFO:   - 数据保存路径: eye_hand_data/data2025110303
+2025-11-03 07:08:15 - __main__ - INFO: response:{"arm_state":{"err":[0],"joint":[124,12724,103,11362,-4,119578,-133],"pose":[237606,801,552068,3142,634,3148]},"state":"current_arm_state"}
+
+2025-11-03 07:08:15 - __main__ - INFO: 获取状态：成功，当前位姿为[0.237606, 0.000801, 0.552068, 3.142, 0.634, 3.148]
+2025-11-03 07:08:15 - __main__ - INFO: ===采集第1次数据！图像保存至: eye_hand_data/data2025110303/1.jpg
+2025-11-03 07:15:53 - libs.auxiliary - INFO: create folder eye_hand_data/data20251103
+2025-11-03 07:15:53 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 07:15:53 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 07:15:53 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 07:15:53 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 07:15:54 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 07:15:54 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 07:15:54 - __main__ - INFO: RealSense D405 相机初始化成功
+2025-11-03 07:15:54 - __main__ - INFO: 开始手眼标定程序（D405版本）
+2025-11-03 07:15:54 - __main__ - INFO: 操作说明：
+2025-11-03 07:15:54 - __main__ - INFO:   - 按 's' 键采集当前帧和机械臂位姿
+2025-11-03 07:15:54 - __main__ - INFO:   - 按 'q' 键退出程序
+2025-11-03 07:15:54 - __main__ - INFO:   - 数据保存路径: eye_hand_data/data20251103
+2025-11-03 07:16:00 - __main__ - INFO: response:{"arm_state":{"err":[0],"joint":[124,12726,101,11368,-4,119579,-131],"pose":[237616,797,552042,3142,634,3148]},"state":"current_arm_state"}
+
+2025-11-03 07:16:00 - __main__ - INFO: 获取状态：成功，当前位姿为[0.237616, 0.000797, 0.552042, 3.142, 0.634, 3.148]
+2025-11-03 07:16:00 - __main__ - INFO: ===采集第1次数据！图像保存至: eye_hand_data/data20251103/1.jpg
+2025-11-03 07:17:22 - __main__ - INFO: response:{"command":"get_teach_frame","frame_type":0}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[428,46191,85,11361,6546,68909,-293],"pose":[490919,21114,435429,2984,931,3088]},"state":"current_arm_state"}
+
+2025-11-03 07:17:22 - __main__ - INFO: 获取状态：成功，当前位姿为[0.490919, 0.021114, 0.435429, 2.984, 0.931, 3.088]
+2025-11-03 07:17:22 - __main__ - INFO: ===采集第2次数据！图像保存至: eye_hand_data/data20251103/2.jpg
+2025-11-03 07:17:52 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[5071,-35179,247,9860,10508,125498,-281],"pose":[-82569,17338,610079,-2705,1367,-2454]},"state":"current_arm_state"}
+
+2025-11-03 07:17:52 - __main__ - INFO: 获取状态：成功，当前位姿为[-0.082569, 0.017338, 0.610079, -2.705, 1.367, -2.454]
+2025-11-03 07:17:52 - __main__ - INFO: ===采集第3次数据！图像保存至: eye_hand_data/data20251103/3.jpg
+2025-11-03 07:18:00 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[5066,-22307,-543,31147,3777,125251,-282],"pose":[49845,11478,572755,3126,801,-3003]},"state":"current_arm_state"}
+
+2025-11-03 07:18:00 - __main__ - INFO: 获取状态：成功，当前位姿为[0.049845, 0.011478, 0.572755, 3.126, 0.801, -3.003]
+2025-11-03 07:18:00 - __main__ - INFO: ===采集第4次数据！图像保存至: eye_hand_data/data20251103/4.jpg
+2025-11-03 07:18:14 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[4927,1452,136,31107,1627,103735,-284],"pose":[229544,24783,556909,3125,762,-3037]},"state":"current_arm_state"}
+
+2025-11-03 07:18:14 - __main__ - INFO: 获取状态：成功，当前位姿为[0.229544, 0.024783, 0.556909, 3.125, 0.762, -3.037]
+2025-11-03 07:18:14 - __main__ - INFO: ===采集第5次数据！图像保存至: eye_hand_data/data20251103/5.jpg
+2025-11-03 07:18:19 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[4882,14144,15,31400,1499,89214,-292],"pose":[325331,32086,522344,3120,789,-3049]},"state":"current_arm_state"}
+
+2025-11-03 07:18:19 - __main__ - INFO: 获取状态：成功，当前位姿为[0.325331, 0.032086, 0.522344, 3.12, 0.789, -3.049]
+2025-11-03 07:18:19 - __main__ - INFO: ===采集第6次数据！图像保存至: eye_hand_data/data20251103/6.jpg
+2025-11-03 07:18:30 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"run_drag_trajectory","run_state":true}
+{"device":0,"state":"current_trajectory_state","trajectory_connect":0,"trajectory_state":true}
+{"command":"run_drag_trajectory","run_state":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[4916,32387,-422,31398,616,68466,-303],"pose":[443239,37758,441050,3138,833,-3055]},"state":"current_arm_state"}
+
+2025-11-03 07:18:30 - __main__ - INFO: 获取状态：成功，当前位姿为[0.443239, 0.037758, 0.44105, 3.138, 0.833, -3.055]
+2025-11-03 07:18:30 - __main__ - INFO: ===采集第7次数据！图像保存至: eye_hand_data/data20251103/7.jpg
+2025-11-03 07:18:37 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[3857,51873,-3471,31396,508,39737,-304],"pose":[544625,21740,335694,-3062,994,-3041]},"state":"current_arm_state"}
+
+2025-11-03 07:18:37 - __main__ - INFO: 获取状态：成功，当前位姿为[0.544625, 0.02174, 0.335694, -3.062, 0.994, -3.041]
+2025-11-03 07:18:37 - __main__ - INFO: ===采集第8次数据！图像保存至: eye_hand_data/data20251103/8.jpg
+2025-11-03 07:18:59 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[-76629,51907,45068,32942,39020,89277,-282],"pose":[300070,-277768,400238,1850,225,2198]},"state":"current_arm_state"}
+
+2025-11-03 07:18:59 - __main__ - INFO: 获取状态：成功，当前位姿为[0.30007, -0.277768, 0.400238, 1.85, 0.225, 2.198]
+2025-11-03 07:18:59 - __main__ - INFO: ===采集第9次数据！图像保存至: eye_hand_data/data20251103/9.jpg
+2025-11-03 07:19:06 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[-57742,54814,41392,35908,35024,68468,-284],"pose":[415701,-218906,360870,1893,243,2178]},"state":"current_arm_state"}
+
+2025-11-03 07:19:06 - __main__ - INFO: 获取状态：成功，当前位姿为[0.415701, -0.218906, 0.36087, 1.893, 0.243, 2.178]
+2025-11-03 07:19:06 - __main__ - INFO: ===采集第10次数据！图像保存至: eye_hand_data/data20251103/10.jpg
+2025-11-03 07:19:15 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[-37438,66618,45810,35566,17899,37199,-284],"pose":[532283,-135355,275444,1958,392,2090]},"state":"current_arm_state"}
+
+2025-11-03 07:19:15 - __main__ - INFO: 获取状态：成功，当前位姿为[0.532283, -0.135355, 0.275444, 1.958, 0.392, 2.09]
+2025-11-03 07:19:15 - __main__ - INFO: ===采集第11次数据！图像保存至: eye_hand_data/data20251103/11.jpg
+2025-11-03 07:19:26 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[-28855,73578,45401,28401,5581,32769,-291],"pose":[561684,-106978,230784,2078,543,2158]},"state":"current_arm_state"}
+
+2025-11-03 07:19:26 - __main__ - INFO: 获取状态：成功，当前位姿为[0.561684, -0.106978, 0.230784, 2.078, 0.543, 2.158]
+2025-11-03 07:19:26 - __main__ - INFO: ===采集第12次数据！图像保存至: eye_hand_data/data20251103/12.jpg
+2025-11-03 07:19:52 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[44765,60071,-31039,29304,-18499,57124,-269],"pose":[468261,225541,294238,-2232,454,-2169]},"state":"current_arm_state"}
+
+2025-11-03 07:19:52 - __main__ - INFO: 获取状态：成功，当前位姿为[0.468261, 0.225541, 0.294238, -2.232, 0.454, -2.169]
+2025-11-03 07:19:52 - __main__ - INFO: ===采集第13次数据！图像保存至: eye_hand_data/data20251103/13.jpg
+2025-11-03 07:19:59 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[53197,33862,-30955,29279,-16167,81005,-269],"pose":[356352,199534,455331,-2459,635,-2388]},"state":"current_arm_state"}
+
+2025-11-03 07:19:59 - __main__ - INFO: 获取状态：成功，当前位姿为[0.356352, 0.199534, 0.455331, -2.459, 0.635, -2.388]
+2025-11-03 07:19:59 - __main__ - INFO: ===采集第14次数据！图像保存至: eye_hand_data/data20251103/14.jpg
+2025-11-03 07:20:06 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[85693,33961,-40333,29248,-27842,104247,-234],"pose":[207851,263111,459716,-2314,378,-2233]},"state":"current_arm_state"}
+
+2025-11-03 07:20:06 - __main__ - INFO: 获取状态：成功，当前位姿为[0.207851, 0.263111, 0.459716, -2.314, 0.378, -2.233]
+2025-11-03 07:20:06 - __main__ - INFO: ===采集第15次数据！图像保存至: eye_hand_data/data20251103/15.jpg
+2025-11-03 07:20:14 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[95832,12126,-42426,28330,-37692,116364,-277],"pose":[163268,147085,543608,-2537,558,-2429]},"state":"current_arm_state"}
+
+2025-11-03 07:20:14 - __main__ - INFO: 获取状态：成功，当前位姿为[0.163268, 0.147085, 0.543608, -2.537, 0.558, -2.429]
+2025-11-03 07:20:14 - __main__ - INFO: ===采集第16次数据！图像保存至: eye_hand_data/data20251103/16.jpg
+2025-11-03 07:20:31 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[49292,58286,-42338,44130,-23131,46874,-269],"pose":[472626,186522,293736,-2035,317,-2109]},"state":"current_arm_state"}
+
+2025-11-03 07:20:31 - __main__ - INFO: 获取状态：成功，当前位姿为[0.472626, 0.186522, 0.293736, -2.035, 0.317, -2.109]
+2025-11-03 07:20:32 - __main__ - INFO: ===采集第17次数据！图像保存至: eye_hand_data/data20251103/17.jpg
+2025-11-03 07:20:41 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[31578,69206,-39984,44067,-22652,24477,-270],"pose":[545336,91541,213162,-2026,330,-2065]},"state":"current_arm_state"}
+
+2025-11-03 07:20:41 - __main__ - INFO: 获取状态：成功，当前位姿为[0.545336, 0.091541, 0.213162, -2.026, 0.33, -2.065]
+2025-11-03 07:20:41 - __main__ - INFO: ===采集第18次数据！图像保存至: eye_hand_data/data20251103/18.jpg
+2025-11-03 07:21:01 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[24316,60261,-33486,44791,5538,29654,-265],"pose":[537236,66364,239886,-2546,785,-2603]},"state":"current_arm_state"}
+
+2025-11-03 07:21:01 - __main__ - INFO: 获取状态：成功，当前位姿为[0.537236, 0.066364, 0.239886, -2.546, 0.785, -2.603]
+2025-11-03 07:21:01 - __main__ - INFO: ===采集第19次数据！图像保存至: eye_hand_data/data20251103/19.jpg
+2025-11-03 07:21:19 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[10794,52951,-33401,44837,48416,41940,-284],"pose":[527436,10267,281120,2616,721,2551]},"state":"current_arm_state"}
+
+2025-11-03 07:21:19 - __main__ - INFO: 获取状态：成功，当前位姿为[0.527436, 0.010267, 0.28112, 2.616, 0.721, 2.551]
+2025-11-03 07:21:19 - __main__ - INFO: ===采集第20次数据！图像保存至: eye_hand_data/data20251103/20.jpg
+2025-11-03 07:21:26 - __main__ - INFO: 相机已关闭
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/1.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/2.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/3.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/4.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/5.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/6.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/7.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/8.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/9.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/10.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/11.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/12.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/13.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/14.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/15.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/16.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/17.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/18.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/19.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 读 eye_hand_data/data20251103/20.jpg
+2025-11-03 07:38:00 - __main__ - INFO: 旋转矩阵是:
+ [[ 0.99859039  0.03378273 -0.04093849]
+ [-0.04204147  0.97424426 -0.22154152]
+ [ 0.03239981  0.22295035  0.97429123]]
+2025-11-03 07:38:00 - __main__ - INFO: 平移向量是:
+ [[-0.14000424]
+ [ 0.13065011]
+ [ 0.01118844]]
+2025-11-03 07:38:00 - __main__ - INFO: 四元数是：
+ [ 0.11186477 -0.01845697 -0.01908259  0.99336875]
+2025-11-03 07:58:16 - __main__ - INFO: 读 eye_hand_data/data20251103/1.jpg
+2025-11-03 07:58:16 - __main__ - INFO: 读 eye_hand_data/data20251103/2.jpg
+2025-11-03 07:58:16 - __main__ - INFO: 读 eye_hand_data/data20251103/3.jpg
+2025-11-03 07:58:16 - __main__ - INFO: 读 eye_hand_data/data20251103/4.jpg
+2025-11-03 07:58:16 - __main__ - INFO: 读 eye_hand_data/data20251103/5.jpg
+2025-11-03 07:58:16 - __main__ - INFO: 读 eye_hand_data/data20251103/6.jpg
+2025-11-03 07:58:16 - __main__ - INFO: 读 eye_hand_data/data20251103/7.jpg
+2025-11-03 07:58:16 - __main__ - INFO: 读 eye_hand_data/data20251103/8.jpg
+2025-11-03 07:58:16 - __main__ - INFO: 读 eye_hand_data/data20251103/9.jpg
+2025-11-03 07:58:16 - __main__ - INFO: 读 eye_hand_data/data20251103/10.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 读 eye_hand_data/data20251103/11.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 读 eye_hand_data/data20251103/12.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 读 eye_hand_data/data20251103/13.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 读 eye_hand_data/data20251103/14.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 读 eye_hand_data/data20251103/15.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 读 eye_hand_data/data20251103/16.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 读 eye_hand_data/data20251103/17.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 读 eye_hand_data/data20251103/18.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 读 eye_hand_data/data20251103/19.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 读 eye_hand_data/data20251103/20.jpg
+2025-11-03 07:58:17 - __main__ - INFO: 旋转矩阵是:
+ [[ 0.99859039  0.03378273 -0.04093849]
+ [-0.04204147  0.97424426 -0.22154152]
+ [ 0.03239981  0.22295035  0.97429123]]
+2025-11-03 07:58:17 - __main__ - INFO: 平移向量是:
+ [[-0.14000424]
+ [ 0.13065011]
+ [ 0.01118844]]
+2025-11-03 07:58:17 - __main__ - INFO: 四元数是：
+ [ 0.11186477 -0.01845697 -0.01908259  0.99336875]
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/1.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/2.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/3.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/4.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/5.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/6.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/7.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/8.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/9.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/10.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/11.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/12.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/13.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/14.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/15.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/16.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/17.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/18.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/19.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 读 eye_hand_data/data20251103/20.jpg
+2025-11-03 07:58:36 - __main__ - INFO: 旋转矩阵是:
+ [[ 0.99859039  0.03378273 -0.04093849]
+ [-0.04204147  0.97424426 -0.22154152]
+ [ 0.03239981  0.22295035  0.97429123]]
+2025-11-03 07:58:36 - __main__ - INFO: 平移向量是:
+ [[-0.14000424]
+ [ 0.13065011]
+ [ 0.01118844]]
+2025-11-03 07:58:36 - __main__ - INFO: 四元数是：
+ [ 0.11186477 -0.01845697 -0.01908259  0.99336875]
+2025-11-03 08:03:53 - __main__ - INFO: 读 eye_hand_data/data20251103/1.jpg
+2025-11-03 08:03:53 - __main__ - INFO: 读 eye_hand_data/data20251103/2.jpg
+2025-11-03 08:03:53 - __main__ - INFO: 读 eye_hand_data/data20251103/3.jpg
+2025-11-03 08:03:53 - __main__ - INFO: 读 eye_hand_data/data20251103/4.jpg
+2025-11-03 08:03:53 - __main__ - INFO: 读 eye_hand_data/data20251103/5.jpg
+2025-11-03 08:03:53 - __main__ - INFO: 读 eye_hand_data/data20251103/6.jpg
+2025-11-03 08:03:53 - __main__ - INFO: 读 eye_hand_data/data20251103/7.jpg
+2025-11-03 08:03:53 - __main__ - INFO: 读 eye_hand_data/data20251103/8.jpg
+2025-11-03 08:03:53 - __main__ - INFO: 读 eye_hand_data/data20251103/9.jpg
+2025-11-03 08:03:53 - __main__ - INFO: 读 eye_hand_data/data20251103/10.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 读 eye_hand_data/data20251103/11.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 读 eye_hand_data/data20251103/12.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 读 eye_hand_data/data20251103/13.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 读 eye_hand_data/data20251103/14.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 读 eye_hand_data/data20251103/15.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 读 eye_hand_data/data20251103/16.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 读 eye_hand_data/data20251103/17.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 读 eye_hand_data/data20251103/18.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 读 eye_hand_data/data20251103/19.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 读 eye_hand_data/data20251103/20.jpg
+2025-11-03 08:03:54 - __main__ - INFO: 旋转矩阵是:
+ [[ 0.99859039  0.03378288 -0.04093848]
+ [-0.04204162  0.97424423 -0.22154162]
+ [ 0.03239977  0.22295045  0.97429121]]
+2025-11-03 08:03:54 - __main__ - INFO: 平移向量是:
+ [[-0.0273603 ]
+ [ 0.0725604 ]
+ [ 0.03294046]]
+2025-11-03 08:03:54 - __main__ - INFO: 四元数是：
+ [ 0.11186482 -0.01845695 -0.01908267  0.99336874]
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/1.jpg
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/2.jpg
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/3.jpg
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/4.jpg
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/5.jpg
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/6.jpg
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/7.jpg
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/8.jpg
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/9.jpg
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/10.jpg
+2025-11-03 10:19:27 - __main__ - INFO: 读 eye_hand_data/data20251103/11.jpg
+2025-11-03 10:19:28 - __main__ - INFO: 读 eye_hand_data/data20251103/12.jpg
+2025-11-03 10:19:28 - __main__ - INFO: 读 eye_hand_data/data20251103/13.jpg
+2025-11-03 10:19:28 - __main__ - INFO: 读 eye_hand_data/data20251103/14.jpg
+2025-11-03 10:19:28 - __main__ - INFO: 读 eye_hand_data/data20251103/15.jpg
+2025-11-03 10:19:28 - __main__ - INFO: 读 eye_hand_data/data20251103/16.jpg
+2025-11-03 10:19:28 - __main__ - INFO: 读 eye_hand_data/data20251103/17.jpg
+2025-11-03 10:19:28 - __main__ - INFO: 读 eye_hand_data/data20251103/18.jpg
+2025-11-03 10:19:28 - __main__ - INFO: 读 eye_hand_data/data20251103/19.jpg
+2025-11-03 10:19:28 - __main__ - INFO: 读 eye_hand_data/data20251103/20.jpg
+2025-11-03 10:19:28 - __main__ - INFO: 旋转矩阵是:
+ [[ 0.99859039  0.03378288 -0.04093848]
+ [-0.04204162  0.97424423 -0.22154162]
+ [ 0.03239977  0.22295045  0.97429121]]
+2025-11-03 10:19:28 - __main__ - INFO: 平移向量是:
+ [[-0.0273603 ]
+ [ 0.0725604 ]
+ [ 0.03294046]]
+2025-11-03 10:19:28 - __main__ - INFO: 四元数是：
+ [ 0.11186482 -0.01845695 -0.01908267  0.99336874]
+2025-11-03 11:17:35 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110302
+2025-11-03 11:17:35 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 11:17:35 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 11:17:35 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 11:17:35 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 11:17:35 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 11:17:35 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 11:17:35 - __main__ - ERROR: 相机连接异常：xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+Traceback (most recent call last):
+  File "calib_d405_collect.py", line 209, in displayD405
+    pipeline.start(config)
+RuntimeError: xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+2025-11-03 11:17:41 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110303
+2025-11-03 11:17:41 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 11:17:41 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 11:17:42 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 11:17:42 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 11:17:42 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 11:17:42 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 11:17:42 - __main__ - ERROR: 相机连接异常：xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+Traceback (most recent call last):
+  File "calib_d405_collect.py", line 209, in displayD405
+    pipeline.start(config)
+RuntimeError: xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+2025-11-03 11:18:59 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110304
+2025-11-03 11:18:59 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 11:18:59 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 11:18:59 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 11:18:59 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 11:18:59 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 11:18:59 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 11:18:59 - __main__ - ERROR: 相机连接异常：xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+Traceback (most recent call last):
+  File "calib_d405_collect.py", line 209, in displayD405
+    pipeline.start(config)
+RuntimeError: xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+2025-11-03 11:19:03 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110305
+2025-11-03 11:19:03 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 11:19:03 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 11:19:04 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 11:19:04 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 11:19:04 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 11:19:04 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 11:19:04 - __main__ - ERROR: 相机连接异常：xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+Traceback (most recent call last):
+  File "calib_d405_collect.py", line 209, in displayD405
+    pipeline.start(config)
+RuntimeError: xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+2025-11-03 11:19:13 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110306
+2025-11-03 11:19:13 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 11:19:13 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 11:19:13 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 11:19:13 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 11:19:13 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 11:19:13 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 11:19:13 - __main__ - ERROR: 相机连接异常：xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+Traceback (most recent call last):
+  File "calib_d405_collect.py", line 209, in displayD405
+    pipeline.start(config)
+RuntimeError: xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+2025-11-03 11:19:32 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110307
+2025-11-03 11:19:32 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 11:19:32 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 11:19:32 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 11:19:32 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 11:19:32 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 11:19:32 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 11:19:32 - __main__ - ERROR: 相机连接异常：xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+Traceback (most recent call last):
+  File "calib_d405_collect.py", line 209, in displayD405
+    pipeline.start(config)
+RuntimeError: xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+2025-11-03 11:19:54 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110308
+2025-11-03 11:19:54 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 11:19:54 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 11:19:54 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 11:19:54 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 11:19:54 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 11:19:54 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 11:19:54 - __main__ - ERROR: 相机连接异常：xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+Traceback (most recent call last):
+  File "calib_d405_collect.py", line 209, in displayD405
+    pipeline.start(config)
+RuntimeError: xioctl(VIDIOC_S_FMT) failed, errno=16 Last Error: Device or resource busy
+2025-11-03 11:23:18 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110309
+2025-11-03 11:23:18 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 11:23:18 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 11:23:18 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 11:23:18 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 11:23:18 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 11:23:18 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 11:23:18 - __main__ - INFO: RealSense D405 相机初始化成功
+2025-11-03 11:23:18 - __main__ - INFO: 开始手眼标定程序（D405版本）
+2025-11-03 11:23:18 - __main__ - INFO: 操作说明：
+2025-11-03 11:23:18 - __main__ - INFO:   - 按 's' 键采集当前帧和机械臂位姿
+2025-11-03 11:23:18 - __main__ - INFO:   - 按 'q' 键退出程序
+2025-11-03 11:23:18 - __main__ - INFO:   - 数据保存路径: eye_hand_data/data2025110309
+2025-11-03 11:23:55 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[24117,7175,-16395,69127,631,84399,-163313],"pose":[284829,46468,393387,-3064,-334,-160]},"state":"current_arm_state"}
+
+2025-11-03 11:23:55 - __main__ - INFO: 获取状态：成功，当前位姿为[0.284829, 0.046468, 0.393387, -3.064, -0.334, -0.16]
+2025-11-03 11:23:55 - __main__ - INFO: ===采集第1次数据！图像保存至: eye_hand_data/data2025110309/1.jpg
+2025-11-03 11:24:00 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[22171,5365,-35716,75537,7943,80902,-156343],"pose":[278221,-35899,380449,-2925,-270,-666]},"state":"current_arm_state"}
+
+2025-11-03 11:24:00 - __main__ - INFO: 获取状态：成功，当前位姿为[0.278221, -0.035899, 0.380449, -2.925, -0.27, -0.666]
+2025-11-03 11:24:00 - __main__ - INFO: ===采集第2次数据！图像保存至: eye_hand_data/data2025110309/2.jpg
+2025-11-03 11:24:05 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[22160,15233,-33619,75492,18343,77431,-197038],"pose":[312754,7694,339935,-3043,-287,87]},"state":"current_arm_state"}
+
+2025-11-03 11:24:05 - __main__ - INFO: 获取状态：成功，当前位姿为[0.312754, 0.007694, 0.339935, -3.043, -0.287, 0.087]
+2025-11-03 11:24:05 - __main__ - INFO: ===采集第3次数据！图像保存至: eye_hand_data/data2025110309/3.jpg
+2025-11-03 11:24:20 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[20558,23249,-35553,65753,24807,83091,-223530],"pose":[337914,18140,338832,3147,-286,553]},"state":"current_arm_state"}
+
+2025-11-03 11:24:20 - __main__ - INFO: 获取状态：成功，当前位姿为[0.337914, 0.01814, 0.338832, 3.147, -0.286, 0.553]
+2025-11-03 11:24:20 - __main__ - INFO: ===采集第4次数据！图像保存至: eye_hand_data/data2025110309/4.jpg
+2025-11-03 11:24:25 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[20701,18679,-35121,55318,24356,92443,-258033],"pose":[322369,25818,400346,2896,-272,1276]},"state":"current_arm_state"}
+
+2025-11-03 11:24:25 - __main__ - INFO: 获取状态：成功，当前位姿为[0.322369, 0.025818, 0.400346, 2.896, -0.272, 1.276]
+2025-11-03 11:24:25 - __main__ - INFO: ===采集第5次数据！图像保存至: eye_hand_data/data2025110309/5.jpg
+2025-11-03 11:24:31 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[24077,23065,-27984,49140,9732,99391,-283959],"pose":[318414,44181,389037,2969,68,1834]},"state":"current_arm_state"}
+
+2025-11-03 11:24:31 - __main__ - INFO: 获取状态：成功，当前位姿为[0.318414, 0.044181, 0.389037, 2.969, 0.068, 1.834]
+2025-11-03 11:24:31 - __main__ - INFO: ===采集第6次数据！图像保存至: eye_hand_data/data2025110309/6.jpg
+2025-11-03 11:24:36 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[26338,28065,-22545,47046,5445,97507,-297427],"pose":[333653,75266,367318,3043,152,2185]},"state":"current_arm_state"}
+
+2025-11-03 11:24:36 - __main__ - INFO: 获取状态：成功，当前位姿为[0.333653, 0.075266, 0.367318, 3.043, 0.152, 2.185]
+2025-11-03 11:24:36 - __main__ - INFO: ===采集第7次数据！图像保存至: eye_hand_data/data2025110309/7.jpg
+2025-11-03 11:24:53 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[44075,44542,-60184,33717,22629,107453,-284313],"pose":[341196,120358,354155,3095,324,1912]},"state":"current_arm_state"}
+
+2025-11-03 11:24:53 - __main__ - INFO: 获取状态：成功，当前位姿为[0.341196, 0.120358, 0.354155, 3.095, 0.324, 1.912]
+2025-11-03 11:24:53 - __main__ - INFO: ===采集第8次数据！图像保存至: eye_hand_data/data2025110309/8.jpg
+2025-11-03 11:24:56 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[45727,44561,-55453,33701,26067,106482,-301172],"pose":[335009,154966,343883,-3122,224,2328]},"state":"current_arm_state"}
+
+2025-11-03 11:24:56 - __main__ - INFO: 获取状态：成功，当前位姿为[0.335009, 0.154966, 0.343883, -3.122, 0.224, 2.328]
+2025-11-03 11:24:56 - __main__ - INFO: ===采集第9次数据！图像保存至: eye_hand_data/data2025110309/9.jpg
+2025-11-03 11:25:02 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[55312,33975,-51427,38684,10714,106523,-341604],"pose":[295086,154043,390747,-2917,251,3127]},"state":"current_arm_state"}
+
+2025-11-03 11:25:03 - __main__ - INFO: 获取状态：成功，当前位姿为[0.295086, 0.154043, 0.390747, -2.917, 0.251, 3.127]
+2025-11-03 11:25:03 - __main__ - INFO: ===采集第10次数据！图像保存至: eye_hand_data/data2025110309/10.jpg
+2025-11-03 11:25:16 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[66259,26490,-49273,41590,3327,113554,-206711],"pose":[237389,164065,416297,2829,36,859]},"state":"current_arm_state"}
+
+2025-11-03 11:25:16 - __main__ - INFO: 获取状态：成功，当前位姿为[0.237389, 0.164065, 0.416297, 2.829, 0.036, 0.859]
+2025-11-03 11:25:16 - __main__ - INFO: ===采集第11次数据！图像保存至: eye_hand_data/data2025110309/11.jpg
+2025-11-03 11:25:21 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[64986,23628,-51260,53947,4505,107558,-237786],"pose":[244727,135362,389447,2969,181,1310]},"state":"current_arm_state"}
+
+2025-11-03 11:25:21 - __main__ - INFO: 获取状态：成功，当前位姿为[0.244727, 0.135362, 0.389447, 2.969, 0.181, 1.31]
+2025-11-03 11:25:21 - __main__ - INFO: ===采集第12次数据！图像保存至: eye_hand_data/data2025110309/12.jpg
+2025-11-03 11:25:28 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[63218,2235,-52436,72560,3256,94618,-255539],"pose":[232962,58659,396484,2953,-72,1527]},"state":"current_arm_state"}
+
+2025-11-03 11:25:28 - __main__ - INFO: 获取状态：成功，当前位姿为[0.232962, 0.058659, 0.396484, 2.953, -0.072, 1.527]
+2025-11-03 11:25:28 - __main__ - INFO: ===采集第13次数据！图像保存至: eye_hand_data/data2025110309/13.jpg
+2025-11-03 11:25:33 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[62466,-11300,-59735,78729,-1593,89777,-281505],"pose":[224355,-19304,399691,2820,-81,1811]},"state":"current_arm_state"}
+
+2025-11-03 11:25:33 - __main__ - INFO: 获取状态：成功，当前位姿为[0.224355, -0.019304, 0.399691, 2.82, -0.081, 1.811]
+2025-11-03 11:25:33 - __main__ - INFO: ===采集第14次数据！图像保存至: eye_hand_data/data2025110309/14.jpg
+2025-11-03 11:25:40 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[62903,-10064,-62336,98948,3442,73086,-308665],"pose":[223824,10,323563,2836,-33,2238]},"state":"current_arm_state"}
+
+2025-11-03 11:25:40 - __main__ - INFO: 获取状态：成功，当前位姿为[0.223824, 1e-05, 0.323563, 2.836, -0.033, 2.238]
+2025-11-03 11:25:40 - __main__ - INFO: ===采集第15次数据！图像保存至: eye_hand_data/data2025110309/15.jpg
+2025-11-03 11:25:55 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[48128,11659,-43912,75981,5241,82105,-355632],"pose":[280510,54634,354763,-3108,236,-3115]},"state":"current_arm_state"}
+
+2025-11-03 11:25:55 - __main__ - INFO: 获取状态：成功，当前位姿为[0.28051, 0.054634, 0.354763, -3.108, 0.236, -3.115]
+2025-11-03 11:25:55 - __main__ - INFO: ===采集第16次数据！图像保存至: eye_hand_data/data2025110309/16.jpg
+2025-11-03 11:26:07 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[49323,29678,-47451,55747,13956,98385,-258648],"pose":[298708,114781,348162,3046,119,1530]},"state":"current_arm_state"}
+
+2025-11-03 11:26:07 - __main__ - INFO: 获取状态：成功，当前位姿为[0.298708, 0.114781, 0.348162, 3.046, 0.119, 1.53]
+2025-11-03 11:26:07 - __main__ - INFO: ===采集第17次数据！图像保存至: eye_hand_data/data2025110309/17.jpg
+2025-11-03 11:26:15 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[27063,36452,-42565,41114,20805,107634,-263986],"pose":[336779,54513,352469,3117,68,1425]},"state":"current_arm_state"}
+
+2025-11-03 11:26:15 - __main__ - INFO: 获取状态：成功，当前位姿为[0.336779, 0.054513, 0.352469, 3.117, 0.068, 1.425]
+2025-11-03 11:26:15 - __main__ - INFO: ===采集第18次数据！图像保存至: eye_hand_data/data2025110309/18.jpg
+2025-11-03 11:26:21 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[3105,31017,-43037,46288,37952,111075,-281274],"pose":[319123,-46103,371668,3117,-267,1373]},"state":"current_arm_state"}
+
+2025-11-03 11:26:21 - __main__ - INFO: 获取状态：成功，当前位姿为[0.319123, -0.046103, 0.371668, 3.117, -0.267, 1.373]
+2025-11-03 11:26:21 - __main__ - INFO: ===采集第19次数据！图像保存至: eye_hand_data/data2025110309/19.jpg
+2025-11-03 11:26:27 - __main__ - INFO: response:{"command":"start_drag_teach","drag_teach":true}
+{"command":"stop_drag_teach","drag_teach":true}
+{"arm_state":{"err":[0],"joint":[17383,19522,-43034,26017,26717,126250,-284798],"pose":[254588,13872,479804,2924,-26,1755]},"state":"current_arm_state"}
+
+2025-11-03 11:26:27 - __main__ - INFO: 获取状态：成功，当前位姿为[0.254588, 0.013872, 0.479804, 2.924, -0.026, 1.755]
+2025-11-03 11:26:27 - __main__ - INFO: ===采集第20次数据！图像保存至: eye_hand_data/data2025110309/20.jpg
+2025-11-03 11:26:30 - __main__ - INFO: 用户退出
+2025-11-03 11:26:30 - __main__ - INFO: 相机已关闭
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/1.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/2.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/3.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/4.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/5.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/6.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/7.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/8.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/9.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/10.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/11.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/12.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/13.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/14.jpg
+2025-11-03 11:27:07 - __main__ - INFO: 读 eye_hand_data/data2025110309/15.jpg
+2025-11-03 11:27:08 - __main__ - INFO: 读 eye_hand_data/data2025110309/16.jpg
+2025-11-03 11:27:08 - __main__ - INFO: 读 eye_hand_data/data2025110309/17.jpg
+2025-11-03 11:27:08 - __main__ - INFO: 读 eye_hand_data/data2025110309/18.jpg
+2025-11-03 11:27:08 - __main__ - INFO: 读 eye_hand_data/data2025110309/19.jpg
+2025-11-03 11:27:08 - __main__ - INFO: 读 eye_hand_data/data2025110309/20.jpg
+2025-11-03 11:27:08 - __main__ - INFO: 旋转矩阵是:
+ [[ 0.99914281  0.02943285 -0.0291094 ]
+ [-0.03487169  0.97735557 -0.20871046]
+ [ 0.02230729  0.20954665  0.97754416]]
+2025-11-03 11:27:08 - __main__ - INFO: 平移向量是:
+ [[-0.03476449]
+ [ 0.08450728]
+ [ 0.05237743]]
+2025-11-03 11:27:08 - __main__ - INFO: 四元数是：
+ [ 0.10517019 -0.01292866 -0.01616929  0.99423872]
+2025-11-03 11:46:53 - libs.auxiliary - INFO: create folder eye_hand_data/data2025110310
+2025-11-03 11:46:53 - libs.auxiliary - INFO: command:['ping', '-c', '1', '192.168.1.18']
+2025-11-03 11:46:53 - __main__ - INFO: robot_ip:192.168.1.18
+2025-11-03 11:46:53 - __main__ - INFO: response:{"change_work_frame":true,"command":"set_change_work_frame"}
+
+2025-11-03 11:46:53 - __main__ - INFO: 成功连接到机械臂 192.168.1.18:8080
+2025-11-03 11:46:53 - __main__ - INFO: 检测到 1 个RealSense设备
+2025-11-03 11:46:53 - __main__ - INFO:   设备: Intel RealSense D405
+2025-11-03 11:46:53 - __main__ - INFO: RealSense D405 相机初始化成功
+2025-11-03 11:46:53 - __main__ - INFO: 开始手眼标定程序（D405版本）
+2025-11-03 11:46:53 - __main__ - INFO: 操作说明：
+2025-11-03 11:46:53 - __main__ - INFO:   - 按 's' 键采集当前帧和机械臂位姿
+2025-11-03 11:46:53 - __main__ - INFO:   - 按 'q' 键退出程序
+2025-11-03 11:46:53 - __main__ - INFO:   - 数据保存路径: eye_hand_data/data2025110310
+2025-11-03 11:46:55 - __main__ - INFO: 用户退出
+2025-11-03 11:46:56 - __main__ - INFO: 相机已关闭
